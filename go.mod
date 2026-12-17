@@ -4,7 +4,7 @@ require (
 	github.com/apex/log v1.9.0
 	github.com/aws/aws-sdk-go-v2 v1.51.0
 	github.com/aws/aws-sdk-go-v2/config v1.34.1
-	github.com/aws/aws-sdk-go-v2/service/ec2 v1.355.1
+	github.com/aws/aws-sdk-go-v2/service/ec2 v1.356.0
 	github.com/aws/aws-sdk-go-v2/service/ec2instanceconnect v1.46.1
 	github.com/hashicorp/go-multierror v1.1.1
 	github.com/ktr0731/go-fuzzyfinder v0.9.0
