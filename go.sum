@@ -310,6 +310,8 @@ github.com/aws/aws-sdk-go-v2/service/ec2 v1.356.1 h1:TpyGxvwIDiyJZJ0tAEd8nKdXAa1
 github.com/aws/aws-sdk-go-v2/service/ec2 v1.356.1/go.mod h1:FGWSoTozdGuEi7DhgNwFpG1iJVhWDwhRD+Rh6yEfJG4=
 github.com/aws/aws-sdk-go-v2/service/ec2 v1.357.0 h1:GD+nDYJ2RVfALqA6m2mpRDP+YUQumrt5SWaW0rhNTrY=
 github.com/aws/aws-sdk-go-v2/service/ec2 v1.357.0/go.mod h1:pq032Hh/0ysJf3obADMJxDg8YVlsSJ/aXy3Mk3V6nII=
+github.com/aws/aws-sdk-go-v2/service/ec2 v1.358.0 h1:JeA3SM5JOo+m1HNH00lsk71YNkRbQM2ec5h2oJ5/Lwo=
+github.com/aws/aws-sdk-go-v2/service/ec2 v1.358.0/go.mod h1:pq032Hh/0ysJf3obADMJxDg8YVlsSJ/aXy3Mk3V6nII=
 github.com/aws/aws-sdk-go-v2/service/ec2instanceconnect v1.44.1 h1:HDhrw2osxu+2fvSkKy7qJfhCwhFRunDPlqNVERInIwA=
 github.com/aws/aws-sdk-go-v2/service/ec2instanceconnect v1.44.1/go.mod h1:8zfaOMxXjkZv8O47F8x0gD42oFK0JHUBTKeUxEfBOfY=
 github.com/aws/aws-sdk-go-v2/service/ec2instanceconnect v1.44.2 h1:9THqMDWvCl9Idt9uAZN6JbuoYW6v3/CpgB1iNsckUnc=
